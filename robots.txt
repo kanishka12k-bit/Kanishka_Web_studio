@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kanishkawebstudio.pages.dev/sitemap.xml
