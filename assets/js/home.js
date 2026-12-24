@@ -1,12 +1,3 @@
-/* ============================================================
-   home.js  -  HOME PAGE ONLY
-     1. Hero slider (automatic)
-     2. Typing code window
-     3. Floating particles
-     4. Process line
-     5. Project popup
-   ============================================================ */
-
 /* ── 1. Hero slider ──
    The new photo gets "active" (comes forward), the old one gets "last-active" (fades back).
    To add more photos just add more <img class="slide"> lines in index.html. */
@@ -38,8 +29,8 @@
 (function () {
   const target = document.getElementById('typedCode');
   const snippets = [
-    "const studio = {\n  name: 'Kanishka Web Studio',\n  place: 'Bandarawela 📍',\n  services: ['Design', 'Build'],\n  mobile: true\n};\n\nstudio.build('your idea'); 🚀",
-    "<section class=\"hero\">\n  <h1>Your Business</h1>\n  <p>Now online ✨</p>\n  <a class=\"btn\">\n    Contact Us\n  </a>\n</section>",
+    "const studio = {\n  name: 'Kanishka Web Studio',\n  place: 'Bandarawela',\n  services: ['Design', 'Build'],\n  mobile: true\n};\n\nstudio.build('your idea'); ",
+    "<section class=\"hero\">\n  <h1>Your Business</h1>\n  <p>Now online </p>\n  <a class=\"btn\">\n    Contact Us\n  </a>\n</section>",
     ".website {\n  design: beautiful;\n  speed: fast;\n  layout: responsive;\n  animation: smooth;\n}"
   ];
   let snippet = 0;
